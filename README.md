@@ -7,8 +7,8 @@
 
 > Aplicação web para controle financeiro pessoal com gráficos interativos, categorização de despesas e persistência local. Ideal para organizar receitas e despesas de forma visual e prática.
 
-![Dashboard Preview](imagens/print1.png)
-![Dashboard Preview](imagens/print2.png)
+![Dashboard Preview](imagens/print1.PNG)
+![Dashboard Preview](imagens/print2.PNG)
 
 ## 📌 Sobre o Projeto
 
