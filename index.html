@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Financeiro Pessoal</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1><i class="fas fa-chart-line"></i> Meu Dashboard Financeiro</h1>
+            <button id="resetDataBtn" class="btn-reset">🔄 Resetar Dados</button>
+        </header>
+
+        
+        <div class="cards">
+            <div class="card saldo">
+                <h3>Saldo Total</h3>
+                <div class="value" id="saldoTotal">R$ 0,00</div>
+            </div>
+            <div class="card receitas">
+                <h3>Receitas</h3>
+                <div class="value" id="totalReceitas">R$ 0,00</div>
+            </div>
+            <div class="card despesas">
+                <h3>Despesas</h3>
+                <div class="value" id="totalDespesas">R$ 0,00</div>
+            </div>
+        </div>
+
+        
+        <div class="chart-area">
+            <canvas id="expenseChart" width="400" height="300"></canvas>
+        </div>
+
+        
+        <div class="form-area">
+            <h2>Nova Transação</h2>
+            <div class="form-grid">
+                <input type="text" id="descricao" placeholder="Descrição" required>
+                <input type="number" id="valor" placeholder="Valor (R$)" step="0.01" required>
+                <select id="tipo">
+                    <option value="receita">Receita</option>
+                    <option value="despesa">Despesa</option>
+                </select>
+                <select id="categoria">
+                    <option value="Alimentação">Alimentação</option>
+                    <option value="Transporte">Transporte</option>
+                    <option value="Moradia">Moradia</option>
+                    <option value="Lazer">Lazer</option>
+                    <option value="Saúde">Saúde</option>
+                    <option value="Outros">Outros</option>
+                </select>
+                <button id="addTransacaoBtn" class="btn-add">➕ Adicionar</button>
+            </div>
+        </div>
+
+      
+        <div class="list-area">
+            <div class="filters">
+                <select id="filtroTipo">
+                    <option value="todas">Todas</option>
+                    <option value="receita">Receitas</option>
+                    <option value="despesa">Despesas</option>
+                </select>
+                <select id="filtroCategoria">
+                    <option value="todas">Todas categorias</option>
+                    <option value="Alimentação">Alimentação</option>
+                    <option value="Transporte">Transporte</option>
+                    <option value="Moradia">Moradia</option>
+                    <option value="Lazer">Lazer</option>
+                    <option value="Saúde">Saúde</option>
+                    <option value="Outros">Outros</option>
+                </select>
+            </div>
+            <div class="transactions-list" id="transactionsList">
+                
+                <div class="empty-message">Nenhuma transação cadastrada.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

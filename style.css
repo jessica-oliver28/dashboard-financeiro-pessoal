@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background: linear-gradient(145deg, #e6f0fa 0%, #cfe3f5 100%);
+    padding: 30px 20px;
+}
+
+.dashboard-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding: 1.5rem 2rem 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-reset {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-reset:hover {
+    background: #dc2626;
+    transform: scale(1.02);
+}
+
+.cards {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.card {
+    flex: 1;
+    background: #f8fafc;
+    border-radius: 1.5rem;
+    padding: 1.2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 6px solid;
+}
+
+.card.saldo {border-left-color: #3b82f6; }
+.card.receitas {border-left-color: #22c55e;}
+.card.despesas {border-left-color: #f97316;}
+
+
+.card h3 {
+    font-size: 1rem;
+    color: #475569;
+    letter-spacing: 0.5px;
+}
+
+
+.card .value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-top: 8px;
+    color: #0f172a;
+}
+
+.chart-area {
+    background: #ffffff;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid #e2e8f0;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.form-area {
+    background: #fef9e6;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+
+.form-area h2 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    color: #2d3a5e;
+}
+
+
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+
+.form-grid input, .form-grid select, .btn-add {
+    padding: 0.8rem 1rem;
+    border-radius: 2rem;
+    border: 1px solid #cbd5e1;
+    font-size: 0.9rem;
+    background: white;
+}
+
+
+.form-grid input, .form-grid select {
+    flex: 1 1 180px;
+}
+
+
+.btn-add {
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;
+}
+
+
+.btn-add:hover {
+    background: #2563eb;
+}
+
+
+.list-area {
+    background: white;
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+
+
+.filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding: 0 0.2rem;
+}
+
+
+.filters select {
+    padding: 0.6rem 1rem;
+    border-radius: 2rem;
+    border: 1px solid #cbd5e1;
+    background: white;
+}
+
+
+.transactions-list {
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+
+.transactions-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f1f5f9;
+    margin-bottom: 0.7rem;
+    padding: 0.8rem 1.2rem;
+    border-radius: 1rem;
+    transition: 0.1s;
+}
+
+
+.transaction-item:hover {
+    background: #e6edf5;
+}
+
+
+.transaction-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: baseline;
+    flex: 2;
+}
+
+
+.transaction-desc {
+    font-weight: 600;
+    min-width: 140px;
+}
+
+
+.transaction-cat {
+    background: #e2e8f0;
+    padding: 0.2rem 0.8rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+
+.transaction-value {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+
+.receita-valor {
+    color: #16a34a;
+}
+
+
+.despesa-valor {
+    color: #dc2626;
+}
+
+
+.transaction-actions button {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 10px;
+    padding: 5px;
+    border-radius: 50%;
+    transition: 0.1s;
+}
+
+
+.btn-edit {
+    color: #3b82f6;
+}
+
+.btn-edit:hover {
+    background: #dbeafe;
+}
+
+.btn-delete {
+    color: #ef4444;
+}
+
+.btn-delete:hover {
+    background: #fee2e2;
+}
+
+
+.empty-message {
+    text-align: center;
+    padding: 2rem;
+    color: #64748b;
+}
+
+
+@media (max-width: 700px) {
+    .dashboard-container {
+        padding: 1rem;
+    }
+    .transaction-info {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+    .transactions-item {
+        flex-wrap: wrap;
+    }
+}
+
+
